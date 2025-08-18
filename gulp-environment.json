@@ -1,0 +1,18 @@
+{
+    "SECRET_KEY": "Uma senha muito forte praticamente impossível de ser quebrada",
+    "PROJECT_FOLDER_ROOT": "../",
+    "ENCRYPTED_FOLDER": "../encrypted",
+    "DECRYPTED_FOLDER": "../decrypted",
+    "ACTIVE_BACKUP_FILES_BACKUP": true,
+    "BACKUP_FOLDER": "../bkp",
+    "NAMES_TO_IGNORE": [
+        "package-lock.json",
+        "node_modules",
+        "rebenque",
+        "encrypted",
+        "decrypted",
+        "bkp",
+        "public",
+        "lib"
+    ]
+}
