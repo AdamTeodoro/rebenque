@@ -35,7 +35,7 @@
 ```
 
 <h3>Passo 3</h3>
-<h4>Configure arquivos que não devem ser encriptados e garanta que o arquivo gulp-environment.json fique registrado junto, o caminho para os arquivos ignorados devem começar a partir da raiz do projeto, como por exemplo:</h4>
+<h4>Configure arquivos que não devem ser encriptados e garanta que o arquivo gulp-environment.json fique registrado junto na variável 'FILE_NAMES_TO_IGNORE', o caminho para os arquivos ignorados devem começar a partir da raiz do projeto, como por exemplo:</h4>
 
 ```
     {
