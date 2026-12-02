@@ -91,7 +91,7 @@
 <h4>Agora você pode criar uma '.git' na sua 'ENCRIPTED_FOLDER' e fazer commits encriptados para o repositório remoto.</h4>
 
 <h3>Passo 8</h3>
-<h4>Não se esqueça! é necessário instalar as dependências na raiz do rebenque para que o rebenque funcione:</h4>
+<h4>Não se esqueça, com o node.js instalado na sua máquina acesse a pasta raiz do rebenque e instale as dependências na raiz do rebenque para que o rebenque funcione rodando o comando:</h4>
 
 ```
     npm install --save
