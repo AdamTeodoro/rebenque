@@ -8,7 +8,6 @@
 <h1>
 !IMPORTANTE ADICIONE ALGUMAS PASTAS DO REBENQUE NA GIT IGNORE DO SEU PROJETO CONFORME O EXEMPLO E ADICIONE A PASTA DE ENCRIPTAÇÃO E BKP NA LISTA DE PASTAS QUE DEVEM SER IGNORADAS, PARA QUE NÃO OCORRA A ENCRIPTAÇÃO DA ENCRIPTAÇÃO
 </h1>
-<h3></h3>
 ```
     rebenque/bkp
     rebenque/encrypted
@@ -50,7 +49,7 @@
 
 <h3>Passo 4</h3>
 <h4>
-    Configure o destino do código fonte encriptado, dessa maneira: 
+    Configure o destino do código fonte encriptado, dessa maneira(faça todo o gerenciamento do repositório remoto nessa pasta): 
 </h4>
 
 ```
@@ -122,11 +121,7 @@
 
 <h1>DICAS</h1>
 
-<h2>Crie um repositório apenas LOCALMENTE na raiz do projeto, para continuar usando as funcionalidades da IDE relacionadas ao git, funcionalidades como:</h2>
-
-<h4>1 - verificar mudanças em arquivos</h4>
-<h4>2 - desfazer mudanças de arquivos</h4>
-<h4>3 - controle de versão local</h4>
+<h2>Crie um repositório apenas LOCALMENTE na raiz do projeto, para continuar usando as funcionalidades da IDE relacionadas ao git, funcionalidades como verificar mudanças em arquivos, desfazer mudanças de arquivos e controle de versão local, mas faça gerenciamento do projeto remoto somente dentro da pasta de arquivos encriptados descrito no arquivo 'gulp-environment.json'</h2>
 
 <h2>Ao adicionar o rebenque na raiz do seu projeto é possível adicionar um comando mais simples de encryptação da seguinte maneira: </h2>
 <h3>Na package.json do seu projeto: </h3>
