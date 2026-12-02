@@ -76,7 +76,7 @@
 
 <h3>Passo 6</h3>
 <h4>
-    Adicione sua senha de encriptação na variável: '<b>SECRET_KEY</b>'
+    No arquivo 'gulp-environment.json' adicione sua senha de encriptação na variável: '<b>SECRET_KEY</b>'
 </h4>
 
 ```
