@@ -1,7 +1,7 @@
 <h1>Rebenque</h1>
 
 <h2>Descrição</h2>
-<h3>Com essa ferramenta você pode encriptar seu projeto</h3>
+<h3>Com essa ferramenta você pode encriptar seu projeto no github e se tornar invisível aos olhos da microsoft</h3>
 
 <h2>Começando<h2>
 
